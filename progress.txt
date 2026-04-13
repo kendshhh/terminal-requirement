@@ -1,0 +1,6 @@
+# MotionGuard — Training Session History
+# Format: username,technique,precision_score,date
+# This file is auto-managed by the program. Do not edit manually.
+ASD123_,Jab,50.33,2026-04-13
+Kendra123_,Front Block,15.67,2026-04-13
+Kendra123_,Guard Stance,66.33,2026-04-13

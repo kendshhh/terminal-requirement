@@ -1,0 +1,8 @@
+name,tier,description
+Jab,Beginner,Quick straight punch
+Guard Stance,Beginner,Defensive standing posture
+Front Block,Beginner,Forward blocking technique
+Elbow Strike,Amateur,Close-range elbow attack
+Knee Strike,Amateur,Powerful knee raise strike
+Side Kick,Advanced,Lateral foot kick
+Combo Block,Advanced,Multi-step defensive combination
